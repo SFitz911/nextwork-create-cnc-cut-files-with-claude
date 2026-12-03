@@ -1,0 +1,54 @@
+{
+  "sheet_in": [
+    48.0,
+    96.0
+  ],
+  "fit": [
+    {
+      "part": "leg_A (slot from top)",
+      "inside_sheet": true,
+      "bbox_in": [
+        16.0,
+        22.0
+      ]
+    },
+    {
+      "part": "leg_B (slot from bottom)",
+      "inside_sheet": true,
+      "bbox_in": [
+        16.0,
+        22.0
+      ]
+    },
+    {
+      "part": "top (round)",
+      "inside_sheet": true,
+      "bbox_in": [
+        20.0,
+        20.0
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "part": "leg_A (slot from top)",
+      "qty": 1,
+      "material": "0.75 in plywood (nominal)"
+    },
+    {
+      "part": "leg_B (slot from bottom)",
+      "qty": 1,
+      "material": "0.75 in plywood (nominal)"
+    },
+    {
+      "part": "top (round)",
+      "qty": 1,
+      "material": "0.75 in plywood (nominal)"
+    }
+  ],
+  "coupon": [
+    "slot_tight_0.750in",
+    "slot_target_0.770in",
+    "slot_loose_0.810in"
+  ]
+}
